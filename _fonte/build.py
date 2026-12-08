@@ -267,14 +267,14 @@ PRIVACY = {
     <p>Em resumo</p>
     <ul>
       <li>O Foco360 não tem login, cadastro nem servidor. Seus focos, metas e mascotes ficam só no seu celular.</li>
-      <li>A Asvi Studio não recebe, não vende e não tem acesso aos seus dados.</li>
+      <li>A Asvi Studio não recebe, não vende e não tem acesso aos seus dados. Só lemos o que você mesmo nos mandar por e-mail.</li>
       <li>O app não usa o ID de publicidade do Android.</li>
       <li>O SDK de anúncios da Google só é ligado se você pedir um vídeo opcional. As compras passam pelo Google Play.</li>
     </ul>
   </div>
 
   <nav class="toc" aria-label="Nesta página">
-    <a href="#quem">Quem somos</a><a href="#guarda">O que fica no celular</a><a href="#backup">Backup e exportação</a><a href="#compras">Compras</a><a href="#anuncios">Vídeo premiado</a><a href="#permissoes">Permissões</a><a href="#direitos">Seus direitos</a><a href="#contato">Contato</a>
+    <a href="#quem">Quem somos</a><a href="#guarda">O que fica no celular</a><a href="#backup">Backup e exportação</a><a href="#compras">Compras</a><a href="#anuncios">Vídeo premiado</a><a href="#permissoes">Permissões</a><a href="#relato">Relatar um problema</a><a href="#direitos">Seus direitos</a><a href="#contato">Contato</a>
   </nav>
 
   <h2 id="quem">Quem somos</h2>
@@ -321,6 +321,14 @@ PRIVACY = {
     <tr><td>Internet</td><td>Usada apenas pelos componentes do Google Play (compras) e do vídeo premiado. As funções do timer não usam internet.</td></tr>
   </table></div>
 
+  <h2 id="relato">Relatar um problema</h2>
+  <p>Em Ajustes &gt; Sobre, o botão "Relatar um problema" abre o seu app de e-mail com uma mensagem pronta para a Asvi Studio. Além do que você escrever, ela já traz a versão do Foco360, a versão do Android, o fabricante e o modelo do celular e o idioma do app, para a gente conseguir repetir o problema. Você vê tudo antes de enviar e pode apagar o que quiser.</p>
+  <ul>
+    <li>Nada sai do celular até você tocar em enviar no seu app de e-mail. O Foco360 não envia nada sozinho.</li>
+    <li>A mensagem não leva seu histórico, suas configurações, suas compras nem outro dado do app.</li>
+    <li>Se você enviar, recebemos o seu endereço de e-mail e o que estiver na mensagem. Usamos isso só para responder e resolver o problema, e você pode pedir para apagarmos a conversa pelo mesmo e-mail.</li>
+  </ul>
+
   <h2 id="criancas">Crianças</h2>
   <p>O Foco360 não é direcionado a crianças menores de 13 anos e não coleta dados pessoais de crianças de forma consciente.</p>
 
@@ -350,14 +358,14 @@ PRIVACY = {
     <p>In short</p>
     <ul>
       <li>Foco360 has no login, no sign-up and no server. Your focus sessions, goals and mascots stay on your phone only.</li>
-      <li>Asvi Studio does not receive, sell or have access to your data.</li>
+      <li>Asvi Studio does not receive, sell or have access to your data. We only read what you choose to email us.</li>
       <li>The app does not use the Android advertising ID.</li>
       <li>Google's ads SDK is only turned on if you ask for an optional video. Purchases go through Google Play.</li>
     </ul>
   </div>
 
   <nav class="toc" aria-label="On this page">
-    <a href="#who">Who we are</a><a href="#stored">What stays on your phone</a><a href="#backup">Backup and export</a><a href="#purchases">Purchases</a><a href="#ads">Rewarded video</a><a href="#permissions">Permissions</a><a href="#rights">Your rights</a><a href="#contact">Contact</a>
+    <a href="#who">Who we are</a><a href="#stored">What stays on your phone</a><a href="#backup">Backup and export</a><a href="#purchases">Purchases</a><a href="#ads">Rewarded video</a><a href="#permissions">Permissions</a><a href="#report">Report a problem</a><a href="#rights">Your rights</a><a href="#contact">Contact</a>
   </nav>
 
   <h2 id="who">Who we are</h2>
@@ -403,6 +411,14 @@ PRIVACY = {
     <tr><td>Do Not Disturb access (optional)</td><td>Silence the phone during focus only, if you allow it in Android settings.</td></tr>
     <tr><td>Internet</td><td>Used only by the Google Play (purchases) and rewarded video components. The timer features don't use the internet.</td></tr>
   </table></div>
+
+  <h2 id="report">Report a problem</h2>
+  <p>In Settings &gt; About, the "Report a problem" button opens your email app with a ready-made message to Asvi Studio. Besides what you write, it already includes the Foco360 version, the Android version, the phone's maker and model and the app language, so we can reproduce the problem. You see everything before sending and can delete anything you want.</p>
+  <ul>
+    <li>Nothing leaves your phone until you tap send in your email app. Foco360 never sends anything on its own.</li>
+    <li>The message does not include your history, settings, purchases or any other app data.</li>
+    <li>If you send it, we receive your email address and whatever is in the message. We use it only to reply and fix the problem, and you can ask us to delete the conversation by replying to the same email.</li>
+  </ul>
 
   <h2 id="children">Children</h2>
   <p>Foco360 is not directed at children under 13 and does not knowingly collect personal data from children.</p>
@@ -527,7 +543,7 @@ SUPPORT = {
   <h1>Suporte</h1>
   <p class="lead">Dúvida, problema ou ideia para o Foco360? Escreva para a gente. Respondemos em português, inglês ou espanhol, normalmente em até 2 dias úteis.</p>
   <p><a class="mail" href="mailto:{EMAIL}?subject=Foco360">{EMAIL}</a></p>
-  <p class="meta">Se for um problema, conte o modelo do celular, a versão do Android e o que aconteceu. Não precisa mandar seus dados do app.</p>
+  <p class="meta">Se for um problema, conte o que aconteceu. No app, Ajustes &gt; Sobre &gt; Relatar um problema já preenche a versão do app, a do Android e o modelo do celular. Não precisa mandar seus dados do app.</p>
 
   <h2>Perguntas frequentes</h2>
   <h3>O timer atrasou ou parou com a tela apagada</h3>
@@ -549,7 +565,7 @@ SUPPORT = {
   <h1>Support</h1>
   <p class="lead">A question, a problem or an idea for Foco360? Write to us. We answer in Portuguese, English or Spanish, usually within 2 business days.</p>
   <p><a class="mail" href="mailto:{EMAIL}?subject=Foco360">{EMAIL}</a></p>
-  <p class="meta">If it's a problem, tell us your phone model, Android version and what happened. You don't need to send your app data.</p>
+  <p class="meta">If it's a problem, tell us what happened. In the app, Settings &gt; About &gt; Report a problem already fills in the app version, Android version and phone model. You don't need to send your app data.</p>
 
   <h2>FAQ</h2>
   <h3>The timer was late or stopped with the screen off</h3>

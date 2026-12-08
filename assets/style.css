@@ -150,3 +150,6 @@ footer a:hover { color: var(--ink); }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
 section > .narrow { width: min(1080px, 100% - 40px); }
 section > .narrow > * { max-width: 760px; }
+
+/* Links do índice (#secao) não escondem o título atrás do cabeçalho fixo */
+[id] { scroll-margin-top: 88px; }
